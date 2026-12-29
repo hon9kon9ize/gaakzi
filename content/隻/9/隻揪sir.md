@@ -8,6 +8,10 @@ aliases: []
 parents:
   - {title: 香港警察, source: wikipedia}
   - {title: 反對逃犯條例修訂草案運動相關人物, source: wikipedia}
+external_ids:
+  wikidata: Q97191531
+  wikipedia_yue: 隻揪sir
+  wikipedia_zh: 隻揪sir
 sources:
   - {url: "https://zh-yue.wikipedia.org/wiki/%E9%9A%BB%E6%8F%AAsir", from: "維基百科(yue)"}
   - {url: "https://zh.wikipedia.org/wiki/%E9%9A%BB%E6%8F%AAsir", from: "維基百科(zh)"}
