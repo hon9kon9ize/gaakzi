@@ -5,6 +5,10 @@ type: place
 aliases: []
 relations:
   - {rel: 位於, target: 西九文化區}
+  - {rel: 位於, target: 九龍}
+external_ids:
+  wikidata: Q10851500
+  wikipedia_zh: M+
 sources:
   - {url: "https://zh.wikipedia.org/wiki/M%2B", from: "維基百科(zh)"}
 covered_until: 2026-11-16
@@ -12,7 +16,7 @@ updated: 2026-11-17
 ---
 # M+
 
-M+係香港一間位於九龍[[西九文化區]]嘅視覺文化博物館。[^1] 該機構嘅使命係由香港嘅角度出發，配合宏觀同埋具國際性嘅視野，專注於收藏同埋展示20同21世紀嘅視覺文化。[^1]
+M+係香港一間位於[[九龍]][[西九文化區]]嘅視覺文化博物館。[^1] 該機構嘅使命係由香港嘅角度出發，配合宏觀同埋具國際性嘅視野，專注於收藏同埋展示20同21世紀嘅視覺文化。[^1]
 
 ## 背景
 

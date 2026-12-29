@@ -5,6 +5,11 @@ type: organisation
 aliases: []
 relations:
   - {rel: 母公司, target: 香港電訊盈科媒體有限公司}
+  - {rel: 母公司, target: Now TV}
+external_ids:
+  wikidata: Q23697711
+  wikipedia_yue: Viu
+  wikipedia_zh: Viu
 sources:
   - {url: "https://zh-yue.wikipedia.org/wiki/Viu", from: "維基百科(yue)"}
   - {url: "https://zh.wikipedia.org/wiki/Viu", from: "維基百科(zh)"}

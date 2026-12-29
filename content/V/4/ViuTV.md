@@ -5,6 +5,10 @@ type: organisation
 aliases: []
 relations:
   - {rel: 母公司, target: 香港電視娛樂}
+external_ids:
+  wikidata: Q21175575
+  wikipedia_yue: ViuTV
+  wikipedia_zh: ViuTV
 sources:
   - {url: "https://zh-yue.wikipedia.org/wiki/ViuTV", from: "維基百科(yue)"}
   - {url: "https://zh.wikipedia.org/wiki/ViuTV", from: "維基百科(zh)"}
