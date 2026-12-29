@@ -7,6 +7,10 @@ parents:
   - {title: 香港女子歌唱組合, source: wikipedia}
   - {title: 香港音樂家, source: wikipedia}
   - {title: 香港作曲家, source: wikipedia}
+external_ids:
+  wikidata: Q9028778
+  wikipedia_yue: Robynn & Kendy
+  wikipedia_zh: Robynn & Kendy
 sources:
   - {url: "https://zh-yue.wikipedia.org/wiki/Robynn_%26_Kendy", from: "維基百科(yue)"}
   - {url: "https://zh.wikipedia.org/wiki/Robynn_%26_Kendy", from: "維基百科(zh)"}
