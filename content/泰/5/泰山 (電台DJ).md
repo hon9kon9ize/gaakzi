@@ -13,6 +13,7 @@ parents:
 relations:
   - {rel: 隸屬機構, target: 香港商業電台}
   - {rel: 畢業院校, target: 拔萃男書院}
+  - {rel: 師父, target: 蘇施黃}
 external_ids:
   wikidata: Q7223146
   wikipedia_yue: 泰山 (電台DJ)

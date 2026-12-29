@@ -6,6 +6,8 @@ aliases: []
 parents:
   - {title: 香港樂隊, source: wikipedia}
   - {title: 香港摇滚乐团, source: wikipedia}
+relations:
+  - {rel: 籍貫, target: 香港特別行政區}
 external_ids:
   wikidata: Q10853052
   wikipedia_yue: ToNick

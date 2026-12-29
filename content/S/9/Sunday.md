@@ -10,6 +10,7 @@ parents:
   - {title: 香港交易所除咗牌公司, source: wikipedia}
 relations:
   - {rel: 母公司, target: 電訊盈科}
+  - {rel: 位於, target: 香港特別行政區}
 external_ids:
   wikidata: Q7639364
   wikipedia_zh: SUNDAY

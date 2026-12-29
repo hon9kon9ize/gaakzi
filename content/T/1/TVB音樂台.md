@@ -9,6 +9,8 @@ aliases:
 parents:
   - {title: 香港已停播的電視頻道, source: wikipedia}
   - {title: 無綫集團電視頻道, source: wikipedia}
+relations:
+  - {rel: 位於, target: 香港特別行政區}
 external_ids:
   wikidata: Q15908895
   wikipedia_zh: TVB音樂台

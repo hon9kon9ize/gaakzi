@@ -8,6 +8,8 @@ parents:
   - {title: 香港歌唱組合, source: wikipedia}
   - {title: 2023年香港廢除, source: wikipedia}
   - {title: 香港環球唱片旗下藝人, source: wikipedia}
+relations:
+  - {rel: 籍貫, target: 香港特別行政區}
 external_ids:
   wikidata: Q100320717
   wikipedia_zh: One Promise

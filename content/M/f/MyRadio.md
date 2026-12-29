@@ -10,6 +10,7 @@ relations:
   - {rel: 創辦人, target: 黃毓民}
   - {rel: 創辦人, target: 梁錦祥}
   - {rel: 合作夥伴, target: 普羅政治學苑}
+  - {rel: 位於, target: 香港特別行政區}
 external_ids:
   wikidata: Q10851770
   wikipedia_yue: MyRadio

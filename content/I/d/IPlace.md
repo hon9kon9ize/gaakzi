@@ -7,6 +7,8 @@ aliases:
 parents:
   - {title: 香港工業大廈, source: wikipedia}
   - {title: 葵涌, source: wikipedia}
+relations:
+  - {rel: 位於, target: 新界}
 external_ids:
   wikidata: Q65056087
   wikipedia_yue: IPlace

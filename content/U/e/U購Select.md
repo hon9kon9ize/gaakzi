@@ -10,6 +10,7 @@ parents:
   - {title: 香港超級市場, source: wikipedia}
 relations:
   - {rel: 母公司, target: 華潤集團}
+  - {rel: 位於, target: 香港特別行政區}
 external_ids:
   wikidata: Q22098822
   wikipedia_zh: U購Select

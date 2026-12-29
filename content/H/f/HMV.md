@@ -3,6 +3,8 @@ title: HMV
 id: aa486183-4d51-4ee6-802b-18788effed01
 type: organisation
 aliases: []
+relations:
+  - {rel: 位於, target: 倫敦}
 external_ids:
   wikidata: Q10854572
   wikipedia_yue: HMV
