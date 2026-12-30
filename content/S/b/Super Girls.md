@@ -9,7 +9,7 @@ parents:
   - {title: 2022年香港廢除, source: wikipedia}
 sources:
   - {url: "https://zh.wikipedia.org/wiki/Super_Girls", from: "維基百科(zh)"}
-updated: 2026-11-21
+updated: 2026-12-29
 ---
 # Super Girls
 

@@ -12,7 +12,7 @@ relations:
 sources:
   - {url: "https://zh-yue.wikipedia.org/wiki/E-Max", from: "維基百科(yue)"}
   - {url: "https://zh.wikipedia.org/wiki/EMax", from: "維基百科(zh)"}
-updated: 2026-11-22
+updated: 2026-12-29
 ---
 # E-Max
 

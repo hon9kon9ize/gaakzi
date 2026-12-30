@@ -8,6 +8,10 @@ aliases: []
 parents:
   - {title: 港產片, source: wikipedia}
   - {title: 香港續集電影, source: wikipedia}
+external_ids:
+  wikidata: Q24731518
+  wikipedia_yue: 寒戰II
+  wikipedia_zh: 寒戰II
 sources:
   - {url: "https://zh-yue.wikipedia.org/wiki/%E5%AF%92%E6%88%B0II", from: "維基百科(yue)"}
   - {url: "https://zh.wikipedia.org/wiki/%E5%AF%92%E6%88%B0II", from: "維基百科(zh)"}

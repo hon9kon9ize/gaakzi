@@ -10,7 +10,7 @@ parents:
   - {title: 香港交易所上市公司, source: wikipedia}
 sources:
   - {url: "https://zh.wikipedia.org/wiki/YGM%E8%B2%BF%E6%98%93", from: "維基百科(zh)"}
-updated: 2026-11-23
+updated: 2026-12-30
 ---
 # YGM貿易
 

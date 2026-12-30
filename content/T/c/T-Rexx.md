@@ -10,7 +10,7 @@ parents:
 sources:
   - {url: "https://zh-yue.wikipedia.org/wiki/T-Rexx", from: "維基百科(yue)"}
   - {url: "https://zh.wikipedia.org/wiki/%E6%AC%A7%E6%80%80%E5%BE%B7", from: "維基百科(zh)"}
-updated: 2026-11-22
+updated: 2026-12-30
 ---
 # T-Rexx
 

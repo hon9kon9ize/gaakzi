@@ -8,7 +8,7 @@ parents:
   - {title: 石鼓洲, source: wikipedia}
 sources:
   - {url: "https://zh.wikipedia.org/wiki/I%C2%B7PARK1", from: "維基百科(zh)"}
-updated: 2026-11-23
+updated: 2026-12-29
 ---
 # I·PARK1
 

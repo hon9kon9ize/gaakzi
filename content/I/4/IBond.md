@@ -11,7 +11,7 @@ parents:
 sources:
   - {url: "https://zh-yue.wikipedia.org/wiki/IBond", from: "維基百科(yue)"}
   - {url: "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%94%BF%E5%BA%9C%E9%80%9A%E8%84%B9%E6%8E%9B%E9%89%A4%E5%82%B5%E5%88%B8", from: "維基百科(zh)"}
-updated: 2026-11-23
+updated: 2026-12-29
 ---
 # IBond
 

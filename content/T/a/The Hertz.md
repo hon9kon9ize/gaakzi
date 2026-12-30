@@ -7,6 +7,10 @@ parents:
   - {title: 香港樂隊, source: wikipedia}
   - {title: 香港演唱團體, source: wikipedia}
   - {title: 香港摇滚乐团, source: wikipedia}
+external_ids:
+  wikidata: Q109415081
+  wikipedia_yue: The Hertz
+  wikipedia_zh: The Hertz
 sources:
   - {url: "https://zh-yue.wikipedia.org/wiki/The_Hertz", from: "維基百科(yue)"}
   - {url: "https://zh.wikipedia.org/wiki/The_Hertz", from: "維基百科(zh)"}

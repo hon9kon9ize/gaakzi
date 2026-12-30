@@ -9,7 +9,7 @@ relations:
   - {rel: 創辦人, target: 謝霆鋒}
 sources:
   - {url: "https://zh.wikipedia.org/wiki/Po%E6%9C%9D%E9%9C%86", from: "維基百科(zh)"}
-updated: 2026-11-23
+updated: 2026-12-29
 ---
 # Po朝霆
 

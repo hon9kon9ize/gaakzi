@@ -12,7 +12,7 @@ relations:
   - {rel: 母公司, target: 無綫網絡電視}
 sources:
   - {url: "https://zh.wikipedia.org/wiki/TVB%E9%9B%BB%E5%BD%B1%E5%8F%B0", from: "維基百科(zh)"}
-updated: 2026-11-23
+updated: 2026-12-29
 ---
 # TVB電影台
 

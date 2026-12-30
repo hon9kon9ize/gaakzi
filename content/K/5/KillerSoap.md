@@ -7,7 +7,7 @@ parents:
   - {title: 香港樂團, source: wikipedia}
 sources:
   - {url: "https://zh.wikipedia.org/wiki/KillerSoap", from: "維基百科(zh)"}
-updated: 2026-11-22
+updated: 2026-12-30
 ---
 # KillerSoap
 
